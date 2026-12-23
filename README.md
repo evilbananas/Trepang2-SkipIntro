@@ -1,6 +1,8 @@
 # Trepang2 - Skip Intro
 
-A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) mod for **Trepang2** that skips the intro screens and boots straight to the main menu.
+A [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) mod for **Trepang2** that skips the intro logo videos, seizure warning and "Press any key" screen, and boots straight to the main menu.
+
+Only the startup loading screen is affected; mission loading screens work as normal. No game files are modified.
 
 ## Requirements
 - Trepang2
